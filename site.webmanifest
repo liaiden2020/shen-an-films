@@ -1,0 +1,15 @@
+{
+  "name": "沈岸 · AI 短剧导演作品集",
+  "short_name": "沈岸",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#171511",
+  "theme_color": "#171511",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

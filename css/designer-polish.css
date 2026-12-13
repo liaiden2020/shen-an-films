@@ -1,0 +1,214 @@
+/* 页面设计工作台 · 版式与组件精修
+   把三栏从“后台表单”改成更松、更有层次的编辑台。 */
+
+.studio-top {
+  min-height: 64px;
+  padding: 0 22px;
+  gap: 22px;
+}
+.studio-brand { gap: 12px; }
+.studio-back {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  box-shadow: var(--shadow-raised-sm);
+}
+.studio-logo {
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: .16em;
+}
+.studio-sub { font-size: 12px; letter-spacing: .02em; }
+.save-state { padding: 4px 9px; font-size: 12px; }
+.studio-tools { gap: 8px; }
+.view-switch { padding: 4px; border-radius: 11px; }
+.view-btn { min-height: 28px; padding: 0 10px; border-radius: 8px; font-size: 12px; }
+.icon-btn { width: 32px; height: 32px; border-radius: 9px; }
+.ghost-btn, .save-btn, .publish-btn { min-height: 36px; border-radius: 10px; padding: 0 13px; }
+.studio-actions { gap: 8px; }
+
+.studio-main {
+  grid-template-columns: 240px minmax(0, 1fr) 366px;
+  gap: 14px;
+  padding: 14px 16px 16px;
+  background: var(--st-bg);
+}
+.studio-left {
+  padding: 19px 16px;
+  border: 1px solid var(--st-line);
+  border-radius: 16px;
+  box-shadow: var(--shadow-raised-sm), var(--highlight);
+}
+.studio-right {
+  border: 1px solid var(--st-line);
+  border-radius: 16px;
+  box-shadow: var(--shadow-raised-sm), var(--highlight);
+}
+.studio-canvas {
+  border: 1px solid var(--st-line);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: var(--shadow-raised-sm), var(--highlight);
+}
+
+.side-head h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -.03em;
+}
+.side-kicker, .canvas-kicker {
+  font-family: var(--st-sans);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .14em;
+}
+.side-tabs { padding: 4px; border-radius: 10px; margin: 14px 0 13px; }
+.side-tab { min-height: 30px; border-radius: 8px; font-size: 12px; }
+.block-list { display: flex; flex-direction: column; gap: 6px; }
+.block-item {
+  min-height: 46px;
+  padding: 7px 8px;
+  border-radius: 10px;
+  border-color: transparent;
+}
+.block-item-copy { gap: 2px; }
+.block-item-name { font-size: 12px; font-weight: 500; letter-spacing: -.01em; }
+.block-item-index { font-size: 12px; }
+.block-item-type { font-size: 12px; letter-spacing: .06em; }
+.layer-btn { border-radius: 7px; }
+.add-grid { gap: 8px; margin-top: 12px; }
+.add-btn {
+  min-height: 42px;
+  padding: 0 10px;
+  border-radius: 10px;
+  font-size: 12px;
+}
+.left-foot { margin-top: 22px; padding-top: 16px; line-height: 1.8; }
+.asset-wrap, .style-wrap { margin-top: 22px; padding-top: 17px; }
+.asset-grid { gap: 8px; }
+.asset-card, .style-card { border-radius: 10px; }
+
+.canvas-toolbar { min-height: 46px; padding: 0 18px; }
+.canvas-title {
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: -.015em;
+}
+.canvas-status { font-family: var(--st-sans); font-size: 12px; letter-spacing: .01em; }
+.zoom-select { min-height: 30px; border-radius: 8px; padding: 0 24px 0 9px; }
+.page-tabs { min-height: 42px; padding: 0 18px; gap: 6px; }
+.page-tab {
+  min-height: 30px;
+  padding: 0 11px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+.page-tab.is-active { border-radius: 8px; box-shadow: inset 0 -2px 0 var(--st-accent); }
+.page-tab-add {
+  width: 34px;
+  min-width: 34px;
+  padding: 0;
+  border: 1px solid var(--st-line);
+  background: transparent;
+  font-size: 20px;
+}
+.canvas-scroll {
+  padding: 28px 28px 64px;
+  background-size: 20px 20px;
+}
+.artboard {
+  border-radius: 3px;
+  box-shadow: 0 24px 64px rgba(55, 68, 84, .22), 0 0 0 1px rgba(45, 52, 64, .07);
+  transition: width .2s var(--ease), box-shadow .2s var(--ease);
+}
+
+.right-tabs { min-height: 48px; padding: 0 18px; gap: 20px; }
+.right-tab { font-size: 12px; }
+.right-body { padding: 22px 19px 34px; }
+.inspector-head { padding-bottom: 15px; }
+.inspector-head h2 {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -.035em;
+}
+.inspector-head p { margin-top: 6px; font-size: 12px; line-height: 1.6; }
+.inspector-actions { gap: 6px; margin-top: 12px; }
+.inspector-actions button {
+  min-height: 30px;
+  padding: 0 9px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.section-title {
+  margin: 24px 0 9px;
+  padding-top: 17px;
+  font-family: var(--st-sans);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+.field { gap: 7px; margin-top: 14px; }
+.field > span, .field > label { font-size: 12px; letter-spacing: .01em; }
+.field input, .field textarea, .field select {
+  min-height: 37px;
+  padding: 8px 10px;
+  border-radius: 9px;
+  font-size: 12px;
+}
+.field textarea { min-height: 78px; }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.color-grid { gap: 10px; }
+.color-field input { height: 35px; border-radius: 8px; }
+.chips { gap: 6px; margin-top: 8px; }
+.chip { min-height: 28px; padding: 0 10px; border-radius: 99px; font-size: 12px; }
+.share-box { margin-top: 16px; padding: 12px; border-radius: 10px; }
+.share-box button { min-height: 28px; border-radius: 7px; }
+.version-list { gap: 6px; }
+.version-list button { min-height: 32px; border-radius: 8px; padding: 0 9px; }
+.range-row { gap: 10px; }
+.range-row output { font-size: 12px; }
+.check-row { min-height: 30px; font-size: 12px; }
+.check-row input { width: 24px; height: 24px; }
+.editor-help { font-size: 12px; line-height: 1.7; }
+
+.multi-actions button { min-height: 31px; border-radius: 8px; font-size: 11px; }
+.ai-setup { padding: 13px; border-radius: 10px; }
+.ai-setup label { font-size: 12px; }
+.ai-setup input { min-height: 33px; border-radius: 8px; }
+.ai-quick button { min-height: 29px; padding: 0 10px; font-size: 12px; }
+.ai-test-btn { min-height: 30px; border-radius: 8px; }
+.ai-msg { border-radius: 9px; padding: 10px 11px; }
+.ai-msg--user { margin-left: 26px; }
+.ai-compose textarea { min-height: 70px; border-radius: 9px; }
+.mobile-dock { border-radius: 12px; }
+.mobile-dock button { border-radius: 8px; }
+
+@media (max-width: 1180px) {
+  .studio-main { grid-template-columns: 212px minmax(0, 1fr) 328px; gap: 10px; padding: 10px; }
+  .right-body { padding: 19px 15px 30px; }
+}
+@media (max-width: 900px) {
+  .studio-main { grid-template-columns: 190px minmax(0, 1fr); gap: 10px; padding: 10px; }
+  .studio-canvas { border-radius: 14px; }
+  .studio-left { border-radius: 14px; }
+}
+@media (max-width: 680px) {
+  .studio-top { min-height: 0; padding: 9px 11px; gap: 8px; }
+  .studio-main { display: block; height: calc(100vh - 104px); padding: 0; }
+  .studio-canvas { height: 100%; border: 0; border-radius: 0; box-shadow: none; }
+  .canvas-toolbar { min-height: 42px; padding: 0 12px; }
+  .page-tabs { min-height: 38px; padding: 0 12px; }
+  .canvas-scroll { padding: 12px 8px 44px; }
+  .studio-left, .studio-right { border-radius: 12px; }
+}
+
+/* 删除版面后让桌面画布高度平滑回收 */
+.artboard .sf-canvas { transition: height .24s var(--ease); }
+
